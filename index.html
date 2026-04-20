@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chococom by RakTheGank</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- COLOR PALETTE --- */
+        :root {
+            --dark-brown: #3B2318;
+            --orange: #E07A39;
+            --cream: #FFF4E6;
+        }
+
+        /* --- GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: var(--dark-brown);
+            line-height: 1.6;
+            overflow-x: hidden; /* Mencegah scroll horizontal */
+        }
+        h1, h2, h3, .bebas {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 2px;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-container img {
+            height: 40px;
+        }
+        .nav-links a {
+            margin-left: 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+        .nav-links a:hover {
+            color: var(--orange);
+        }
+        .btn-beli {
+            background-color: var(--orange);
+            color: var(--cream);
+            padding: 8px 15px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            display: flex;
+            flex-direction: column; /* Default mobile-first */
+            align-items: center;
+            justify-content: center;
+            padding: 40px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            text-align: center;
+        }
+        .hero-text h1 {
+            font-size: 3.5rem;
+            color: var(--orange);
+            line-height: 1;
+            margin-bottom: 15px;
+        }
+        .hero-text h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+        .hero-text p {
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+        .hero-image {
+            margin-top: 30px;
+            width: 100%;
+        }
+        .hero-image img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        /* --- ABOUT --- */
+        .about {
+            padding: 40px 8%;
+            text-align: center;
+        }
+        .about h2 {
+            font-size: 2.5rem;
+            color: var(--orange);
+            margin-bottom: 15px;
+        }
+        .about p {
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* --- FEATURES --- */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 kolom di HP */
+            gap: 20px;
+            padding: 40px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+        }
+        .feature-box {
+            text-align: center;
+        }
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+        .feature-box h3 {
+            font-size: 0.8rem;
+        }
+
+        /* --- PRODUCT SHOWCASE --- */
+        .showcase {
+            padding: 40px 5%;
+            text-align: center;
+        }
+        .gallery img {
+            width: 100%; /* Gambar mengikuti lebar layar HP */
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 5px solid var(--orange);
+        }
+
+        /* --- TABLET & DESKTOP ADJUSTMENTS --- */
+        @media (min-width: 769px) {
+            .hero {
+                flex-direction: row;
+                text-align: left;
+                min-height: 80vh;
+            }
+            .hero-text { flex: 1; padding-right: 40px; }
+            .hero-image { flex: 1; margin-top: 0; }
+            .hero-text h1 { font-size: 5rem; }
+            .features { grid-template-columns: repeat(4, 1fr); }
+            .gallery img { width: 80%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo" style="border-radius: 50%; background: #fff;">
+            <h2 style="margin: 0; font-size: 1.2rem;">RAKTHEGANK</h2>
+        </div>
+        <div class="nav-links">
+            <a href="https://wa.me/6283821148292" class="btn-beli">Order</a>
+        </div>
+    </nav>
+
+   <section class="hero">
+        <div class="hero-text">
+            <h1>CHOCOCOM</h1>
+            <h2>"Sekali Coba, Pasti Chococom!"</h2>
+            <p>"TUGAS BOLEH NUMPUK, TAPI NGEMIL HARUS TETAP JALAN!"<br>Support system saat otak lagi overheat.</p>
+            <a href="https://wa.me/6283821148292" class="btn-beli">Beli Sekarang</a>
+        </div>
+        <div class="hero-image">
+            <img src="produk.png" alt="Kemasan Chococom">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>BRAND STORY</h2>
+        <p>CHOCO COM lahir dari ide sederhana tiga mahasiswa yang menghadapi rutinitas padat: tugas menumpuk, praktikum, dan deadline tanpa henti. Di tengah tekanan tersebut, mereka menyadari satu hal—setiap orang butuh “jeda kecil” untuk mengembalikan semangat. Berawal dari eksperimen sederhana di waktu luang, mereka mencoba mengolah camilan berbahan dasar singkong dengan sentuhan cokelat premium. Hasilnya adalah perpaduan rasa yang unik: renyah, manis, dan memberikan sensasi nyaman di setiap gigitan. Dari situlah CHOCO COM berkembang, bukan hanya sebagai produk makanan, tetapi sebagai “teman ngemil” yang menemani setiap momen—baik saat belajar, bekerja, maupun beristirahat.</p>
+        <p>Nama CHOCO COM sendiri merepresentasikan kombinasi antara chocolate dan comfort, yaitu kenyamanan sederhana yang bisa dirasakan kapan saja. Filosofi ini menjadi dasar dalam setiap proses pembuatan produk: menghadirkan kualitas, rasa, dan pengalaman yang konsisten. Dengan semangat kolaborasi dan inovasi, ketiga mahasiswa tersebut membangun CHOCO COM sebagai brand yang tidak hanya menjual camilan, tetapi juga menghadirkan energi baru di setiap momen kehidupan.</p>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <div class="feature-icon">🌿</div>
+            <h3>Bahan Pilihan</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">🍫</div>
+            <h3>Coklat Premium</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">✨</div>
+            <h3>Renyah</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">😊</div>
+            <h3>Teman Setia</h3>
+        </div>
+    </section>
+
+    <section id="product" class="showcase">
+        <div class="gallery">
+            <img src="brief.png" alt="Chococom Crispy">
+        </div>
+    </section>
+
+    <footer>
+        <h3>RAKTHEGANK</h3>
+        <p>&copy; 2026 Chococom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
